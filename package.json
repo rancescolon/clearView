@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/akhan23279-cmd/Hackathon-2025-Extension#readme",
   "devDependencies": {
-    "copy-webpack-plugin": "^13.0.1",
+    "copy-webpack-plugin": "^14.0.0",
     "webpack": "^5.102.1",
     "webpack-cli": "^6.0.1"
   }
